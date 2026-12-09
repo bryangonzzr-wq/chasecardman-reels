@@ -1,0 +1,154 @@
+ChaseCardMan_Reels - version NOSUB (sin subtitulos)
+============================================
+
+<reel>_NOSUB.mp4 = mismo video v3 (intro de fuego, efectos, fondos, outro) SIN la banda de subtitulos. Se mantienen los titulares y el CTA del outro.
+Audio = NOVO: cama musical + SFX, SIN voz en off, -14 LUFS, pico real <= -1.4 dBTP, 48 kHz. Duracion igual que la version con subtitulos.
+Stems por semana en Wxx/stems/: <reel>_music.wav y <reel>_sfx.wav (48 kHz, estereo, 16 bit).
+Formato: 1080x1920, 30 fps, bt709. QC: 0 pixeles de subtitulo en y1320-1500, sin barras cyan/magenta en el outro.
+Avisos: w10_edu1 y w10_bofu NO se publican antes del 6 feb 2027. W11/extras/: variantes 3D (A y C) de w11_edu2.
+
+W02
+---
+  w02_edu1: Leccion - "Stop Calling It Holo (Holo vs. Reverse)" | 17.3 s
+  w02_edu2: Juego (Name the Set) - "Set Symbol Quiz #1: Classic 1999-2000" | 21.4 s
+
+W03
+---
+  w03_bofu: Anuncio (BOFU) - "Your Next Chase" | 20.2 s
+  w03_edu1: Leccion - "Read the Card Number" | 23.5 s
+  w03_edu2: Juego (Name the Set) - "Set Quiz #2: Name the Set from the Card" | 24.3 s
+
+W04
+---
+  w04_bofu: Anuncio (BOFU) - "Pick the Finish" | 17.9 s
+  w04_edu1: Leccion - "Near Mint Is Not a Grade" | 19.2 s
+  w04_edu2: Juego (Name the Set) - "Guess the Era: Base vs EX vs Sword & Shield" | 24.3 s
+
+W05
+---
+  w05_bofu: Anuncio (BOFU) - "Before You Pay for Grading" | 18.0 s
+  w05_edu1: Leccion - "Gifting a Card: 4 Checks Before You Buy" | 23.4 s
+  w05_edu2: Juego (Name the Set) - "Finish Challenge: Holo or Reverse Holo?" | 24.3 s
+
+W06
+---
+  w06_bofu: Anuncio (BOFU) - "Old Binder? Look Up Every Card" | 17.3 s
+  w06_edu1: Leccion - "Two Charizards, Two Sets: 4/102 vs 4/130" | 17.3 s
+  w06_edu2: Juego (Name the Set) - "Which Year? Base Set 1999 vs Evolutions 2016" | 24.3 s
+
+W07
+---
+  w07_bofu: Anuncio (BOFU) - "Card Show? Check the Number" | 17.3 s
+  w07_edu1: Leccion - "Sleeve First: Handle Your Best Cards" | 19.1 s
+  w07_edu2: Juego (Name the Set) - "Set Symbol Quiz #2: Neo Era" | 24.3 s
+
+W08
+---
+  w08_bofu: Anuncio (BOFU) - "New Set Coming? Checklist Comes First" | 17.3 s
+  w08_edu1: Leccion - "Flowing Fists Radar (Feb 6, 2027)" | 20.6 s | menciona el lanzamiento del 6 feb 2027: revisar fecha antes de publicar
+  w08_edu2: Juego (Name the Set) - "Same Name, Two Numbers: Primal Kyogre-EX" | 17.3 s
+
+W09
+---
+  w09_bofu: Anuncio (BOFU) - "The Field Guide" | 17.3 s
+  w09_edu1: Leccion - "Why 215/203? Numbers Beyond the Set Total" | 17.4 s
+  w09_edu2: Juego (Name the Set) - "Name the Illustrator: 3 Cards" | 24.3 s
+
+W10
+---
+  w10_bofu: Anuncio (BOFU) - "Tracking Flowing Fists?" | 17.3 s | NO PUBLICAR ANTES DEL 6 FEB 2027
+  w10_edu1: Leccion - "Flowing Fists: Keep English and Japanese Checklists Apart" | 17.8 s | NO PUBLICAR ANTES DEL 6 FEB 2027
+  w10_edu2: Juego (Name the Set) - "Modern Fan Favorites: Name the Set" | 24.3 s
+
+W11
+---
+  w11_bofu: Anuncio (BOFU) - "Same Name, Different Printing" | 17.8 s
+  w11_edu1: Leccion - "Before You Grade: Set Up One Careful Inspection" | 19.0 s
+  extras/w11_edu2_3dA: Juego (Name the Set) - "Check Both Sides: Four Areas Drill" | 21.6 s
+  extras/w11_edu2_3dC: Juego (Name the Set) - "Check Both Sides: Four Areas Drill" | 21.6 s
+  w11_edu2: Juego (Name the Set) - "Check Both Sides: Four Areas Drill" | 21.6 s
+
+W12
+---
+  w12_bofu: Anuncio (BOFU) - "Trade Day? Match Name, Set, Number" | 17.3 s
+  w12_edu1: Leccion - "Better Light Beats a Bigger Magnifier" | 18.7 s
+  w12_edu2: Juego (Name the Set) - "In or Beyond? Number vs Set Total" | 24.3 s
+
+W13
+---
+  w13_bofu: Anuncio (BOFU) - "From Base Set to Mega Evolution (no 2027 / free claims)" | 17.3 s
+  w13_edu1: Leccion - "Black Star Promos: One Name, Every Era" | 20.6 s
+  w13_edu2: Juego (Name the Set) - "Name the Set from One Chase Card" | 24.3 s
+
+W14
+---
+  w14_bofu: Anuncio (BOFU) - "What Is in The Friday Chase" | 17.3 s
+  w14_edu1: Leccion - "Know the Packing Rules Before You Ship" | 21.1 s
+  w14_edu2: Juego (Name the Set) - "EX Era Throwback: Name the Set" | 24.3 s
+
+W15
+---
+  w15_bofu: Anuncio (BOFU) - "From Base Set to the 30th Celebration" | 17.4 s
+  w15_edu1: Leccion - "The 30th Celebration: What It Is" | 22.3 s
+  w15_edu2: Juego (Name the Set) - "Name the Set: 30th Celebration, Evolving Skies, Base Set" | 24.4 s
+
+W16
+---
+  w16_bofu: Anuncio (BOFU) - "Check the Rarity on the Set Checklist" | 17.4 s
+  w16_edu1: Leccion - "Illustration Rare vs Special Illustration Rare" | 20.4 s
+  w16_edu2: Juego (Name the Set) - "Which Rarity? Illustration Rare or Special Illustration Rare" | 24.4 s
+
+W17
+---
+  w17_bofu: Anuncio (BOFU) - "Happy Meal Card? Open the McDonald's Checklist" | 17.3 s
+  w17_edu1: Leccion - "McDonald's Collection: Happy Meal Cards" | 24.6 s
+  w17_edu2: Juego (Name the Set) - "Name the Set: Diamond & Pearl, Platinum, HeartGold & SoulSilver (replaces tiny-symbol quiz)" | 24.3 s
+
+W18
+---
+  w18_bofu: Anuncio (BOFU) - "Know the Card, Not the Set?" | 17.4 s
+  w18_edu1: Leccion - "Series vs Set: Start With the Series (replaces VMAX/Tag Team history, no source)" | 24.4 s
+  w18_edu2: Juego (Name the Set) - "Name the Set: Black & White, XY, Sun & Moon" | 24.4 s
+
+W19
+---
+  w19_bofu: Anuncio (BOFU) - "Rarity Labels Change by Era" | 17.3 s
+  w19_edu1: Leccion - "Rarity Labels Change Between Eras (replaces shipping-tape claim, no source)" | 24.0 s
+  w19_edu2: Juego (Name the Set) - "Name the Set: Gym Heroes, Neo Genesis, Aquapolis" | 24.4 s
+
+W20
+---
+  w20_bofu: Anuncio (BOFU) - "The Collector's Guide" | 17.4 s
+  w20_edu1: Leccion - "A Price Needs Context" | 19.8 s
+  w20_edu2: Juego (Name the Set) - "Name the Set: Brilliant Stars, Astral Radiance, 151" | 24.4 s
+
+W21
+---
+  w21_bofu: Anuncio (BOFU) - "Found a POP Card? Browse the POP Series Checklists" | 17.4 s
+  w21_edu1: Leccion - "Small Checklists: POP Series & Trainer Kits" | 18.4 s
+  w21_edu2: Juego (Name the Set) - "Name the Set: Team Up, Hidden Fates, Cosmic Eclipse" | 24.3 s
+
+W22
+---
+  w22_bofu: Anuncio (BOFU) - "Cards Beyond the Numbered List? Check the Gallery Checklists" | 17.4 s
+  w22_edu1: Leccion - "Gallery Checklists: Cards Beyond the Numbered List" | 19.5 s
+  w22_edu2: Juego (Name the Set) - "Name the Set: Rising Rivals, Supreme Victors, Arceus" | 24.3 s
+
+W23
+---
+  w23_bofu: Anuncio (BOFU) - "Compare Artwork and Exact Card Numbers" | 17.3 s
+  w23_edu1: Leccion - "Collections With Their Own Checklist: Legendary Collection & Call of Legends" | 18.2 s
+  w23_edu2: Juego (Name the Set) - "Name the Set: Paldea Evolved, 151, Prismatic Evolutions" | 24.3 s
+
+W24
+---
+  w24_bofu: Anuncio (BOFU) - "Card From a Happy Meal? Browse the McDonald's Collection Checklists" | 17.8 s
+  w24_edu1: Leccion - "The "Other" Shelf: Southern Islands Has Its Own Checklist" | 20.2 s
+  w24_edu2: Juego (Name the Set) - "Name the Set: Ruby & Sapphire, Dragon Frontiers, Power Keepers" | 24.3 s
+
+W25
+---
+  w25_bofu: Anuncio (BOFU) - "Follow the Mega Evolution Group on ChaseCardMan" | 17.3 s
+  w25_edu1: Leccion - "Promo Checklists: NP Is Nintendo Black Star Promos" | 20.1 s
+  w25_edu2: Juego (Name the Set) - "Name the Set: Flashfire, Primal Clash, Evolutions" | 24.3 s
+
